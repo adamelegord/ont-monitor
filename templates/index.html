@@ -1,0 +1,18 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>ONT Monitor</title>
+<link rel="stylesheet" href="/static/style.css"></head><body>
+<header><h1>ONT Monitor</h1><span id="badge">{{ "DEMO" if demo else "LIVE" }}</span>
+<button id="refresh">Refresh</button><small id="updated"></small></header>
+<main>
+<section class="cards">
+<div class="card"><h2>Status</h2><p id="online">—</p></div>
+<div class="card"><h2>Redaman Rx</h2><p id="rx">—</p><small>dBm · sehat −15 s.d. −25</small></div>
+<div class="card"><h2>Tx Power</h2><p id="tx">—</p><small>dBm</small></div>
+<div class="card"><h2>Suhu Optik</h2><p id="temp">—</p><small>°C</small></div>
+<div class="card"><h2>CPU / RAM ONT</h2><p id="sys">—</p></div>
+<div class="card"><h2>Error PON</h2><p id="pon">—</p><small>BIP / dropped</small></div>
+</section>
+<section><h2>Perangkat WiFi</h2><table><thead><tr><th>IP</th><th>MAC</th><th>SSID</th><th>Band</th><th>Tx/Rx</th></tr></thead>
+<tbody id="clients"></tbody></table></section>
+<p id="error"></p></main>
+<script>window.POLL_INTERVAL={{ interval }};</script><script src="/static/app.js"></script></body></html>

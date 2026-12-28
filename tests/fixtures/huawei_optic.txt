@@ -1,0 +1,4 @@
+RxPower(dBm) : -19.42
+TxPower(dBm) : 2.13
+Temperature(C) : 46
+Voltage(mV) : 3300

@@ -1,0 +1,12 @@
+[Unit]
+Description=ONT Monitor
+After=network.target
+
+[Service]
+WorkingDirectory=/opt/ont-monitor
+ExecStart=/usr/bin/python3 app.py
+Restart=on-failure
+User=ontmonitor
+
+[Install]
+WantedBy=multi-user.target
