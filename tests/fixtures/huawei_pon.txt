@@ -1,0 +1,4 @@
+Bip err : 0
+Dropped packets : 3
+Rx octets : 123456
+Tx octets : 654321
