@@ -1,7 +1,8 @@
 # ONT Monitor
 
+**Bahasa Indonesia** · [English](README.en.md)
+
 Monitor ONT ringan **read-only** lewat Telnet, dengan dashboard WebUI lokal (Flask).
-Lightweight read-only ONT monitor via Telnet with a local Flask dashboard.
 
 > Hanya untuk ONT milikmu sendiri di jaringanmu sendiri. Telnet itu plaintext — pakai hanya di LAN tepercaya, jangan expose dashboard ke internet.
 
